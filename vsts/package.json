@@ -1,0 +1,32 @@
+{
+  "name": "@qodana/vsts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Qodana for Azure Pipelines extension",
+  "scripts": {
+    "test": "jest --config jest.config.js",
+    "bump-dev": "jq '.version |= (split(\".\") | .[2] = (. [2]| tonumber + 1 | tostring) | join(\".\"))' vss-extension.dev.json > tmp.json && mv tmp.json vss-extension.dev.json\n",
+    "package": "npm run bump-dev && cd QodanaScan && npm ci && cd .. && esbuild src/main.ts --platform=node --format=cjs --bundle --outfile=QodanaScan/index.js --target=node16 --external:shelljs --external:azure-pipelines-task-lib",
+    "readme": "cp ../.github/md/azure.md README.md && curl -sS https://raw.githubusercontent.com/JetBrains/Qodana/2022.2/topics/azure-pipelines.md >> README.md && cat ../.github/md/tracker.md >> README.md",
+    "azure": "tfx extension create --manifests vss-extension.json",
+    "azure-dev": "tfx extension create --manifests vss-extension.dev.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JetBrains/qodana-action.git"
+  },
+  "keywords": [
+    "actions",
+    "code-quality",
+    "static-analysis",
+    "qodana"
+  ],
+  "author": "JetBrains",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@qodana/ci-common": "*",
+    "azure-devops-node-api": "^15.1.2",
+    "azure-pipelines-task-lib": "^5.281.2",
+    "azure-pipelines-tool-lib": "^2.281.0"
+  }
+}

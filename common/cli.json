@@ -1,0 +1,11 @@
+{
+  "version": "2026.3.2",
+  "checksum": {
+    "windows_x86_64": "14ea4dba86842e98c5c3d368fba2ed896d4c59ec90da18bf26cf61e7713356aa",
+    "linux_arm64": "75ead5c0bf35ad686bf7100ddd2ba0c36033e4e4733276909a1d0bf132175a47",
+    "darwin_arm64": "fc727c85460b268698433449dc418adfcf31efe6ecee5c0da1158315313c195e",
+    "darwin_x86_64": "dc8f85dfde199a06c8300151d96c7972fb4d233d76619ebd85ce5c06e4539e57",
+    "windows_arm64": "6010a4618bc56020a249b7eeaa9b8960b6b4fe2fa991954f3798c97a5dd0acc6",
+    "linux_x86_64": "ccc9e016a9fcaebb0c628f1028a0d750ed619382b8daf2994697537142e6f662"
+  }
+}
