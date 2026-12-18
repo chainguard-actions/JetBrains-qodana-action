@@ -1,0 +1,24 @@
+{
+  "name": "@qodana/ci-common",
+  "version": "1.0.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JetBrains/qodana-action.git"
+  },
+  "scripts": {
+    "test": "jest --config jest.config.js"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "shell-quote": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/sarif": "^2.1.7",
+    "@types/shell-quote": "^1.7.5"
+  }
+}
