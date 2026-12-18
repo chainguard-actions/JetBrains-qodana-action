@@ -29,6 +29,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2026.3.1 | [`v2026.3.1`](https://github.com/chainguard-actions/JetBrains-qodana-action/tree/v2026.3.1) | [`aa69873`](https://github.com/JetBrains/qodana-action/commit/aa698739cd4b8204ad53291bea7e16cd75da3c9f) | [`HARDENING.md`](https://github.com/chainguard-actions/JetBrains-qodana-action/blob/v2026.3.1/HARDENING.md) |
 | v2026.3.2 | [`v2026.3.2`](https://github.com/chainguard-actions/JetBrains-qodana-action/tree/v2026.3.2) | [`ebc3605`](https://github.com/JetBrains/qodana-action/commit/ebc36052f1e11cb3d0c02c2de950d70d538d9e30) | [`HARDENING.md`](https://github.com/chainguard-actions/JetBrains-qodana-action/blob/v2026.3.2/HARDENING.md) |
 | v2026.3.3 | [`v2026.3.3`](https://github.com/chainguard-actions/JetBrains-qodana-action/tree/v2026.3.3) | [`190c8a8`](https://github.com/JetBrains/qodana-action/commit/190c8a80ad0bd07a33eab63aa7f0c2f36ce6c623) | [`HARDENING.md`](https://github.com/chainguard-actions/JetBrains-qodana-action/blob/v2026.3.3/HARDENING.md) |
+| v2026.3.4 | [`v2026.3.4`](https://github.com/chainguard-actions/JetBrains-qodana-action/tree/v2026.3.4) | [`190c8a8`](https://github.com/JetBrains/qodana-action/commit/190c8a80ad0bd07a33eab63aa7f0c2f36ce6c623) | [`HARDENING.md`](https://github.com/chainguard-actions/JetBrains-qodana-action/blob/v2026.3.4/HARDENING.md) |
 
 ## Privacy
 
